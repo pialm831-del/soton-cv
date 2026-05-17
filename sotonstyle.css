@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:italic;
+}
+.container{
+    max-width: 1000px;
+    background-color: rgb(184, 235, 235);
+    margin: 0 auto;
+    padding:15px;
+}
+.profile-image{
+    height: 200px;
+    width: 200px;
+    border: 3px solid rgb(87, 85, 85);
+    border-radius: 50%;
+float: left;
+
+}
+.bio1{
+   float: left; 
+   padding: 20px;
+   width: 40%;
+}
+.bio{
+    float:right;
+    padding: 20px;
+    text-decoration: none;
+    width: 40%;
+
+}
+
+h1,h2,h3,h4,h5,h6{
+    color: rgb(6, 114, 78);
+}
+
+.contrect a{
+    text-decoration: none;
+    color: rgb(42, 40, 40);
+    font-weight: bold;
+}
+.contrect a:hover{
+    text-decoration: underline;
+    color: brown;
+}
+
+.div-clear{
+    clear: both;
+}
+  .common-hr{
+        border: solid black 1px;
+        border-bottom: none;
+        width: 100%;
+        margin: 20px auto;
+    }  /*parsonal*/
+     .bottom-container{
+    background-color: blue;
+    text-align: center;
+    padding: 10px;
+ }
+ .bottom-container a{
+    color: white;
+    text-decoration: none;
+    margin: 30px;
+     }
+ .bottom-container a:hover{
+    text-decoration: underline;
+    color: brown;
+ }
+ .bottom-container p{
+    color: white;
+    text-decoration: none;
+    margin-top: 30px;
+    }
+
+
+ 
